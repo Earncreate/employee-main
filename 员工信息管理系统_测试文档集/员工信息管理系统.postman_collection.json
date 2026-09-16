@@ -1,0 +1,291 @@
+{
+  "info": {
+    "_postman_id": "a19ddf1a-f5f5-4f6b-8f93-bd104e184a64",
+    "name": "员工信息管理系统",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "21367840"
+  },
+  "item": [
+    {
+      "name": "登录",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8011/?username=admin&password=123456",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8011",
+          "path": [
+            ""
+          ],
+          "query": [
+            {
+              "key": "username",
+              "value": "admin"
+            },
+            {
+              "key": "password",
+              "value": "123456"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "注册页面",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "注册账号",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8011/regist?id=245&userName=duss&password=123456",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8011",
+          "path": [
+            "regist"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "245"
+            },
+            {
+              "key": "userName",
+              "value": "duss"
+            },
+            {
+              "key": "password",
+              "value": "123456"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "查询员工和部门信息",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "添加员工信息",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "employeeName",
+              "value": "杜仙"
+            },
+            {
+              "key": "email",
+              "value": "zhang@123.com"
+            },
+            {
+              "key": "gender",
+              "value": "1"
+            },
+            {
+              "key": "marriageStatus",
+              "value": "已婚"
+            },
+            {
+              "key": "politicalStatus",
+              "value": "党员"
+            },
+            {
+              "key": "cultureStatus",
+              "value": "本科"
+            },
+            {
+              "key": "major",
+              "value": "计算机科学与技术"
+            },
+            {
+              "key": "departmentId",
+              "value": "1"
+            },
+            {
+              "key": "date",
+              "value": "2026-09-11"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8011/add",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8011",
+          "path": [
+            "add"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "获取单独的员工信息",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "修改员工信息",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "id",
+              "value": ""
+            },
+            {
+              "key": "employeeName",
+              "value": "41"
+            },
+            {
+              "key": "email",
+              "value": "张三改"
+            },
+            {
+              "key": "gender",
+              "value": "zhang@test.com"
+            },
+            {
+              "key": "marriageStatus",
+              "value": "1"
+            },
+            {
+              "key": "policalStatus",
+              "value": "未婚"
+            },
+            {
+              "key": "cultureStatus",
+              "value": "党员"
+            },
+            {
+              "key": "major",
+              "value": "硕士"
+            },
+            {
+              "key": "departmentId",
+              "value": "2"
+            },
+            {
+              "key": "date",
+              "value": "2026-09-14"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8011/emp/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8011",
+          "path": [
+            "emp",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "查询员工工资",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "修改工资",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "id",
+            "value": "41"
+          },
+          {
+            "key": "salary",
+            "value": "3500"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8011/salary",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8011",
+          "path": [
+            "salary"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "修改密码",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "考勤查询",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}
